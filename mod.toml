@@ -1,6 +1,6 @@
 name = "Quiet Radar"
-version = "0.2.2"
-author = "burhan522"
-description = "Side job and bank icons no longer stick to the edge of the radar. They show up when you are close and stay on the big map."
+version = "0.4.1"
+author = "SilentProvider244"
+description = "Choose where map icons are shown: only when close, only on the big map or not at all. Side jobs, banks and the icons of every other mod."
 library = "libquiet_radar.so"
 enabled = false

@@ -1,6 +1,6 @@
 # Quiet Radar
 
-Side job icons (green, with a $) and banks stick to the edge of the radar wherever you are. With this PengVIn mod they show up only when you are close (about 150 m). They stay on the big map. Story missions and your waypoint are left alone.
+Decide where map icons show up. Side job icons (green, with a $) and banks no longer stick to the edge of the radar: they show up only when you are close (about 150 m) and stay on the big map. Icons that **other mods** put on the map are found by themselves, and you choose for each kind where it is shown. Story missions and your waypoint are left alone.
 
 > **This mod is designed to work on a NON-OFFICIAL port of GTA VI on PC.**
 > It may be unstable or not work properly.
@@ -18,13 +18,28 @@ Under **Mods > Quiet Radar**:
 - **Side jobs only when close** (on)
 - **Banks only when close** (on)
 - **Missions only when close** (off): mission icons too, main missions included
+- **Icons of other mods**: one setting for all of them, which starts as *As the mod has it*
+- One setting for **each kind of icon** a mod uses, named after the mod and the icon, for example "VI Interiors: door". A kind is added the first time it is seen and is in the menu from the next start
 - **Write the icon list to the log** (off): only needed to find out about another icon
+
+The choices for mods' icons are:
+
+| Choice | Radar | Big map |
+|---|---|---|
+| As the mod has it | as the mod made it | as the mod made it |
+| Only when close | near | yes |
+| Only on the big map | no | yes |
+| Hidden | no | no |
+
+Mods that are written as VISE scripts all run inside VISE. Their icons are named after the scripts that use them, or "VISE" when that is not clear.
 
 ## How it works
 
-Once a second the mod looks through the list of map icons and puts the game's own "short range" rule on the ones above. Turning a switch off takes the rule away again. No code is patched and nothing is written to your save. It only runs on game version 1.0.2.1.
+Once a second the mod looks through the list of map icons and puts one of the game's own rules on those you chose: "short range", "pause map only" or "hidden". Going back to *As the mod has it* takes the rule away again. Nothing is written to your save.
 
-Icons are picked by their style, so an icon another mod adds with the same style is treated the same way.
+To know which mod an icon belongs to, it listens to the game's commands that make an icon and give it a text. The kinds seen are kept in `icons.txt` in the mod's data folder. It only runs on game version 1.0.2.1.
+
+The game's own icons are picked by their style.
 
 ## Build
 
