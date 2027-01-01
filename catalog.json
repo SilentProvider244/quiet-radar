@@ -7,24 +7,24 @@
       "id": "quiet-radar",
       "added": "2026-12-24T01:01:42Z",
       "name": "Quiet Radar",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "author": "SilentProvider244",
-      "updated": "2027-01-01T05:09:50Z",
+      "updated": "2027-01-01T18:03:34Z",
       "category": "World",
       "summary": "Choose where map icons are shown: side jobs, banks and the icons of every other mod.",
       "description": "Side job icons (green, with a $) and banks no longer stick to the edge of the radar: they show up when you are about 150 m away and stay on the pause map. Icons that other mods put on the map are found by themselves, and each kind gets its own setting in the mod menu: as the mod has it, only when close, only on the big map, or hidden. Story missions and your waypoint are left alone; a switch covers mission icons too.",
       "library": "libquiet_radar.so",
-      "source": "https://github.com/SilentProvider244/quiet-radar/tree/40151af3746122e51bf9d640fc476f0387942817",
+      "source": "https://github.com/SilentProvider244/quiet-radar/tree/2d7baa84bc62b529954113dc3829f139570bb962",
       "prebuilt": {
         "repo": "SilentProvider244/quiet-radar",
-        "tag": "v0.4.1",
-        "asset": "QuietRadar-0.4.1.zip",
-        "sha256": "7bb20bebcc96ebe5fd5812235a5c093a0ceb26c2f1d59ae1d976b60008174539",
-        "size": 258406
+        "tag": "v0.4.2",
+        "asset": "QuietRadar-0.4.2.zip",
+        "sha256": "d15e5c58a147e9768d160d3e667d03a30f70528fb8b061e3c202e389c0610bee",
+        "size": 257011
       },
       "requires": [],
       "hotkeys": "",
-      "notes": "Only for title build 1.0.2.1. Uses the title's own rules for map icons and saves nothing in your save. Hooks four of the title's map icon commands through the detour API, to know which mod an icon belongs to. A new kind of icon is in the menu from the next start. Mods written as VISE scripts are told apart by the icons their scripts use; when that is not clear, the menu says VISE.",
+      "notes": "Only for title build 1.0.2.1. Uses the title's own rules for map icons and saves nothing in your save. Hooks three of the title's map icon commands through the detour API, to know which mod an icon belongs to. A new kind of icon is in the menu from the next start. Mods written as VISE scripts are told apart by the icons their scripts use; when that is not clear, the menu says VISE.",
       "upstream": "https://github.com/SilentProvider244/quiet-radar",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1fb5a8\"/><stop offset=\"1\" stop-color=\"#0b4a5c\"/></linearGradient></defs>\n  <rect width=\"48\" height=\"48\" fill=\"url(#g)\"/>\n  <circle cx=\"24\" cy=\"24\" r=\"16\" fill=\"#06303d\" fill-opacity=\".55\" stroke=\"#fff\" stroke-width=\"3\"/>\n  <circle cx=\"24\" cy=\"24\" r=\"8.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n  <path d=\"M24 16.5 L29.5 30 L24 27 L18.5 30 Z\" fill=\"#fff\"/>\n  <circle cx=\"32.5\" cy=\"17\" r=\"3\" fill=\"#ffd23f\"/>\n</svg>"
     }
