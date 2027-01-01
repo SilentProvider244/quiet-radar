@@ -31,15 +31,15 @@ The choices for mods' icons are:
 | Only on the big map | no | yes |
 | Hidden | no | no |
 
-Mods that are written as VISE scripts all run inside VISE. Their icons are named after the scripts that use them, or "VISE" when that is not clear.
+Mods that are written as VISE scripts all run inside VISE. Their icons are named after the mod whose scripts use them, or "VISE" when that is not clear.
 
 ## How it works
 
 Once a second the mod looks through the list of map icons and puts one of the game's own rules on those you chose: "short range", "pause map only" or "hidden". Going back to *As the mod has it* takes the rule away again. Nothing is written to your save.
 
-To know which mod an icon belongs to, it listens to the game's commands that make an icon and give it a text. The kinds seen are kept in `icons.txt` in the mod's data folder. It only runs on game version 1.0.2.1.
+To know which mod an icon belongs to, it listens to the game's three commands that make an icon. The kinds seen are kept in `icons.txt` in the mod's data folder. It only runs on game version 1.0.2.1.
 
-The game's own icons are picked by their style.
+The game's own icons are picked by their style. The switches for jobs, banks and missions are only for those: an icon a mod made follows its own setting, and *As the mod has it* leaves it alone.
 
 ## Build
 

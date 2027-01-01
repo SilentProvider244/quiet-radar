@@ -1,5 +1,5 @@
 name = "Quiet Radar"
-version = "0.4.1"
+version = "0.4.2"
 author = "SilentProvider244"
 description = "Choose where map icons are shown: only when close, only on the big map or not at all. Side jobs, banks and the icons of every other mod."
 library = "libquiet_radar.so"
