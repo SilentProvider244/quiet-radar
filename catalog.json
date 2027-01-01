@@ -24,7 +24,7 @@
       },
       "requires": [],
       "hotkeys": "",
-      "notes": "Only for title build 1.0.2.1. Uses the title's own rules for map icons and saves nothing in your save. A new kind of icon is in the menu from the next start. Mods written as VISE scripts are told apart by the icons their scripts use; when that is not clear, the menu says VISE.",
+      "notes": "Only for title build 1.0.2.1. Uses the title's own rules for map icons and saves nothing in your save. Hooks four of the title's map icon commands through the detour API, to know which mod an icon belongs to. A new kind of icon is in the menu from the next start. Mods written as VISE scripts are told apart by the icons their scripts use; when that is not clear, the menu says VISE.",
       "upstream": "https://github.com/SilentProvider244/quiet-radar",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1fb5a8\"/><stop offset=\"1\" stop-color=\"#0b4a5c\"/></linearGradient></defs>\n  <rect width=\"48\" height=\"48\" fill=\"url(#g)\"/>\n  <circle cx=\"24\" cy=\"24\" r=\"16\" fill=\"#06303d\" fill-opacity=\".55\" stroke=\"#fff\" stroke-width=\"3\"/>\n  <circle cx=\"24\" cy=\"24\" r=\"8.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n  <path d=\"M24 16.5 L29.5 30 L24 27 L18.5 30 Z\" fill=\"#fff\"/>\n  <circle cx=\"32.5\" cy=\"17\" r=\"3\" fill=\"#ffd23f\"/>\n</svg>"
     }
